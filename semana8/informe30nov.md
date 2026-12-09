@@ -1,10 +1,10 @@
-# INFORME 09 DE NOVIEMBRE
+# INFORME DEL 09 DE DICIEMBRE DEL 2026
 Steven Fernando Morocho Barbecho
 
 Instituto Superior Tecnologico Sudamericano
 
 Cuenca 09 del 2026
-## Informe: Grupo 1 — Tipos de ataque a la red
+## Informe: Grupo 1  Tipos de ataque a la red
 
 ---
 
